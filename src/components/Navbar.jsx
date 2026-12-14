@@ -55,6 +55,14 @@ export function Navbar() {
           </div>
 
           <div className="flex items-center gap-4 whitespace-nowrap">
+            <a
+              href={BUSINESS_INFO.phoneHref}
+              className="inline-flex items-center gap-1.5 text-slate-200 hover:text-white transition-colors font-semibold tabular-nums"
+            >
+              <Phone className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+              <span>{BUSINESS_INFO.phoneDisplay}</span>
+            </a>
+            <span className="text-slate-600" aria-hidden="true">|</span>
             <span className="inline-flex items-center gap-1.5 text-teal-300 font-semibold">
               <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
               <span>{BUSINESS_INFO.guaranteeBadge}</span>
@@ -108,10 +116,12 @@ export function Navbar() {
         <div className="hidden lg:flex items-center gap-2 shrink-0">
           <a
             href={BUSINESS_INFO.phoneHref}
+            aria-label={`Call ${BUSINESS_INFO.phoneDisplay}`}
             className="inline-flex items-center gap-1.5 h-10 px-3 xl:px-3.5 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200/80 transition-colors whitespace-nowrap tabular-nums"
           >
             <Phone className="w-4 h-4 text-sky-600 shrink-0" />
-            <span>{BUSINESS_INFO.phoneDisplay}</span>
+            <span className="xl:hidden">Call</span>
+            <span className="hidden xl:inline">{BUSINESS_INFO.phoneDisplay}</span>
           </a>
           <Link
             to="/book"

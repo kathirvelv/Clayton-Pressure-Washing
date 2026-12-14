@@ -143,8 +143,8 @@ export function HomePage() {
                         <ShieldCheck className="w-4 h-4 shrink-0" />
                         <span>100% Satisfaction Guarantee</span>
                       </div>
-                      <p className="text-xs text-slate-600 mt-0.5 truncate">
-                        Residential &amp; Commercial • Clayton, NC
+                      <p className="text-xs text-slate-600 mt-0.5 leading-snug">
+                        Homes &amp; Businesses • Clayton, NC
                       </p>
                     </div>
                     <Link
